@@ -3,47 +3,47 @@
 'use strict';
 const catalog={
   nettsider:{no:'Nettsider',en:'Websites',items:[
-    {id:'onepage',no:'Én-sides nettside',en:'One-page website',price:5900},
-    {id:'businesssite',no:'Bedriftsnettside (inntil 6 sider)',en:'Business website (up to 6 pages)',price:12900},
-    {id:'customsite',no:'Avansert nettside – fra',en:'Custom website – from',price:19900,from:true},
-    {id:'webproject',no:'Annet nettsideprosjekt – fra',en:'Other website project – from',price:9900,from:true},
-    {id:'webcare',no:'Vedlikehold av nettside – per måned',en:'Website maintenance – monthly',price:690,monthly:true}
+    {id:'onepage',no:'Én-sides nettside',en:'One-page website',price:4000},
+    {id:'businesssite',no:'Bedriftsnettside (inntil 6 sider)',en:'Business website (up to 6 pages)',price:6450},
+    {id:'customsite',no:'Avansert nettside – fra',en:'Custom website – from',price:9950,from:true},
+    {id:'webproject',no:'Annet nettsideprosjekt – fra',en:'Other website project – from',price:4950,from:true},
+    {id:'webcare',no:'Vedlikehold av nettside – per måned',en:'Website maintenance – monthly',price:345,monthly:true}
   ]},
   design:{no:'Grafisk design',en:'Graphic design',items:[
-    {id:'social',no:'Design av innlegg til sosiale medier',en:'Social media post design',price:590},
-    {id:'adgraphic',no:'Design av Facebook/Instagram-annonse',en:'Facebook/Instagram ad design',price:790},
-    {id:'logo',no:'Logodesign',en:'Logo design',price:2490},
-    {id:'card',no:'Visittkortdesign',en:'Business card design',price:990},
-    {id:'flyer1',no:'A5-flyer, én side (design)',en:'A5 flyer, one side (design)',price:1290},
-    {id:'flyer2',no:'A5-flyer, to sider (design)',en:'A5 flyer, two sides (design)',price:1790},
-    {id:'brochure',no:'Brosjyre 2–4 sider (design)',en:'2–4 page brochure (design)',price:2990},
-    {id:'poster',no:'Plakat/banner (design)',en:'Poster/banner (design)',price:1290},
-    {id:'designquote',no:'Annet design / trykk – fra',en:'Other design / printing – from',price:990,from:true}
+    {id:'social',no:'Design av innlegg til sosiale medier',en:'Social media post design',price:295},
+    {id:'adgraphic',no:'Design av Facebook/Instagram-annonse',en:'Facebook/Instagram ad design',price:395},
+    {id:'logo',no:'Logodesign',en:'Logo design',price:1245},
+    {id:'card',no:'Visittkortdesign',en:'Business card design',price:495},
+    {id:'flyer1',no:'A5-flyer, én side (design)',en:'A5 flyer, one side (design)',price:645},
+    {id:'flyer2',no:'A5-flyer, to sider (design)',en:'A5 flyer, two sides (design)',price:895},
+    {id:'brochure',no:'Brosjyre 2–4 sider (design)',en:'2–4 page brochure (design)',price:1495},
+    {id:'poster',no:'Plakat/banner (design)',en:'Poster/banner (design)',price:645},
+    {id:'designquote',no:'Annet design / trykk – fra',en:'Other design / printing – from',price:495,from:true}
   ]},
   annonsering:{no:'Annonsering',en:'Advertising',items:[
-    {id:'campaign',no:'Oppsett av én annonsekampanje',en:'Setup of one ad campaign',price:2490},
-    {id:'mgmt',no:'Administrasjon av annonser – per måned',en:'Ads management – monthly',price:3490,monthly:true},
-    {id:'startmonthly',no:'Synlighet Start – per måned',en:'Visibility Start – monthly',price:3990,monthly:true},
-    {id:'plusmonthly',no:'Synlighet Plus – per måned',en:'Visibility Plus – monthly',price:7990,monthly:true},
-    {id:'promonthly',no:'Synlighet Pro – per måned',en:'Visibility Pro – monthly',price:12990,monthly:true},
-    {id:'adsquote',no:'Spesialkampanje – fra',en:'Custom campaign – from',price:3990,from:true}
+    {id:'campaign',no:'Oppsett av én annonsekampanje',en:'Setup of one ad campaign',price:1245},
+    {id:'mgmt',no:'Administrasjon av annonser – per måned',en:'Ads management – monthly',price:1745,monthly:true},
+    {id:'startmonthly',no:'Synlighet Start – per måned',en:'Visibility Start – monthly',price:1995,monthly:true},
+    {id:'plusmonthly',no:'Synlighet Plus – per måned',en:'Visibility Plus – monthly',price:3995,monthly:true},
+    {id:'promonthly',no:'Synlighet Pro – per måned',en:'Visibility Pro – monthly',price:6495,monthly:true},
+    {id:'adsquote',no:'Spesialkampanje – fra',en:'Custom campaign – from',price:1995,from:true}
   ]},
   synlighet:{no:'Google og AI-søk',en:'Google and AI search',items:[
-    {id:'googleai',no:'Synlighet på Google og i AI-søk – fra',en:'Visibility on Google and in AI search – from',price:4990,from:true},
-    {id:'googleprofile',no:'Google bedriftsprofil – oppsett og optimalisering',en:'Google Business Profile setup and optimization',price:2490},
-    {id:'local-seo',no:'Lokal SEO og søkevennlig innhold – fra',en:'Local SEO and search-friendly content – from',price:3990,from:true}
+    {id:'googleai',no:'Synlighet på Google og i AI-søk – fra',en:'Visibility on Google and in AI search – from',price:2495,from:true},
+    {id:'googleprofile',no:'Google bedriftsprofil – oppsett og optimalisering',en:'Google Business Profile setup and optimization',price:1245},
+    {id:'local-seo',no:'Lokal SEO og søkevennlig innhold – fra',en:'Local SEO and search-friendly content – from',price:1995,from:true}
   ]},
   innhold:{no:'Bilder og innhold',en:'Photos and content',items:[
-    {id:'photo5',no:'Produktfotografering – 5 produkter',en:'Product photography – 5 products',price:3900},
-    {id:'photo10',no:'Produktfotografering – 10 produkter',en:'Product photography – 10 products',price:6900},
-    {id:'edit',no:'Redigering av kort video fra kundemateriale',en:'Edit a short customer-supplied video',price:1490},
-    {id:'reel',no:'Opptak og produksjon av kort Reel',en:'Film and produce a short Reel',price:3900},
-    {id:'filmquote',no:'Reklamefilm – fra',en:'Commercial film – from',price:6900,from:true}
+    {id:'photo5',no:'Produktfotografering – 5 produkter',en:'Product photography – 5 products',price:1950},
+    {id:'photo10',no:'Produktfotografering – 10 produkter',en:'Product photography – 10 products',price:3450},
+    {id:'edit',no:'Redigering av kort video fra kundemateriale',en:'Edit a short customer-supplied video',price:745},
+    {id:'reel',no:'Opptak og produksjon av kort Reel',en:'Film and produce a short Reel',price:1950},
+    {id:'filmquote',no:'Reklamefilm – fra',en:'Commercial film – from',price:3450,from:true}
   ]},
   pakker:{no:'Startpakker',en:'Starter packages',items:[
-    {id:'startpakke',no:'Startpakke',en:'Starter package',price:3990},
-    {id:'webpakke',no:'Nettsidepakke',en:'Website package',price:8490},
-    {id:'vekst',no:'Vekstpakke',en:'Growth package',price:12990}
+    {id:'startpakke',no:'Startpakke',en:'Starter package',price:1995},
+    {id:'webpakke',no:'Nettsidepakke',en:'Website package',price:4245},
+    {id:'vekst',no:'Vekstpakke',en:'Growth package',price:6495}
   ]}
 };
 
@@ -83,9 +83,9 @@ const serviceInfo={
 };
 
 const extras=[
-{id:'google',no:'Oppsett og optimalisering av Google bedriftsprofil',en:'Google Business Profile setup and optimization',price:2490},
-{id:'extrapage',no:'Én ekstra nettside / underside',en:'One additional website page',price:1990},
-{id:'extraprofile',no:'Oppsett av ekstra profil i sosiale medier',en:'Setup of an additional social media profile',price:1490}
+{id:'google',no:'Oppsett og optimalisering av Google bedriftsprofil',en:'Google Business Profile setup and optimization',price:1245},
+{id:'extrapage',no:'Én ekstra nettside / underside',en:'One additional website page',price:995},
+{id:'extraprofile',no:'Oppsett av ekstra profil i sosiale medier',en:'Setup of an additional social media profile',price:745}
 ];
 const root=document.getElementById('rr-offers');
 if(!root)return;
