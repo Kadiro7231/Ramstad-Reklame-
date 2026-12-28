@@ -3,7 +3,7 @@
 'use strict';
 const catalog={
   nettsider:{no:'Nettsider',en:'Websites',items:[
-    {id:'onepage',no:'Én-sides nettside',en:'One-page website',price:4000},
+    {id:'onepage',no:'Én-sides nettside',en:'One-page website',price:2950},
     {id:'businesssite',no:'Bedriftsnettside (inntil 6 sider)',en:'Business website (up to 6 pages)',price:6450},
     {id:'customsite',no:'Avansert nettside – fra',en:'Custom website – from',price:9950,from:true},
     {id:'webproject',no:'Annet nettsideprosjekt – fra',en:'Other website project – from',price:4950,from:true},
